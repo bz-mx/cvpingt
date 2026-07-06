@@ -1,4 +1,4 @@
-# AI Platform Prototype
+# cvpingt
 
 This repository is for an AI platform prototype inspired by the VisioX-style reference screens in `pingt/`.
 
@@ -11,7 +11,6 @@ The planned first version uses:
 Current contents:
 
 - `docs/superpowers/specs/2026-07-06-ai-platform-design.md`: approved product and technical design
-- `pingt/`: reference screenshots for the target interface style
 
 ## Demo Account
 
