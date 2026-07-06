@@ -21,6 +21,9 @@ dist/
 # Codex/Superpowers local artifacts
 .superpowers/
 
+# Local reference screenshots
+pingt/
+
 # OS/editor
 .DS_Store
 Thumbs.db
